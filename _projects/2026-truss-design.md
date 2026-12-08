@@ -1,7 +1,7 @@
 ---
 layout: project
 title: Truss Design
-description: Just a spaceship that I designed
+description: Just a bridge that I designed
 featured: true   # change to true to always show this project on your home page
 ---
 
